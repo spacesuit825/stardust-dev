@@ -4,18 +4,17 @@
 #include <exception>
 #include <stdexcept>
 #include <vector>
+#include <iostream>
 
 namespace stardust {
 
     Application::Application(int argc, const char* const* argv) {
 
-
-        run();
-
     }
 
-    Application::run() {     
-        std::print("Running...\n");
+    int Application::run() {     
+        std::cout << "Running...\n" << std::endl;
+        return EXIT_SUCCESS;
     }
 
 }

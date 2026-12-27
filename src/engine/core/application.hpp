@@ -16,6 +16,6 @@ namespace stardust {
             int run();
 
         
-    }
+    };
 
 }
