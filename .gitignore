@@ -1,0 +1,11 @@
+build/
+out/
+.vs/
+.vscode/
+.aurora_jit_cache/
+*.vtk
+*.vtkhdf
+*.hdf
+*.cubin
+compile_commands.json
+CMakeUserPresets.json
